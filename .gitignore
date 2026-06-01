@@ -1,0 +1,50 @@
+node_modules/
+dist/
+build/
+*.log
+*.tgz
+
+# Environment
+.env
+.<((对))>
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+coverage/
+.nuxt/
+.next/
+.out/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Test
+coverage/
+.pytest_cache/
+
+# Local tool config
+.workbuddy/
