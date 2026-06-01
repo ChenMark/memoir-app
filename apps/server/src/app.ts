@@ -19,6 +19,12 @@ app.use((req: Request, res: Response, next: NextFunction) => {
   next()
 })
 
+// Debug endpoint
+app.get('/debug/cwd', (req: Request, res: Response) => {
+  const uploadsPath = path.join(process.cwd(), 'uploads')
+  res.json({ cwd: process.cwd(), uploadsPath, uploadsExists: require('fs').existsSync(uploadsPath) })
+})
+
 // Health check
 app.get('/health', (req: Request, res: Response) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() })

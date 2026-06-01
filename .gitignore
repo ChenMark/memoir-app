@@ -48,3 +48,12 @@ coverage/
 
 # Local tool config
 .workbuddy/
+
+# Uploads
+uploads/
+*.zip
+
+# Test files
+test-*.jpg
+test-*.png
+test-*.jpeg
